@@ -68,7 +68,7 @@
 |--------|---------|
 | mèt | (you) may |
 | rete | to stop, stay, reside |
-| sipann | to stop |
+| sispann | to stop |
 
 ## NOUNS
 
